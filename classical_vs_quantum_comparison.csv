@@ -1,0 +1,6 @@
+Metric,Classical ML,Quantum ML
+Accuracy,1.0,1.0
+Precision,1.0,1.0
+Recall,1.0,1.0
+F1 Score,1.0,1.0
+Training Time,0.013650940000161427,83.92770944099993
